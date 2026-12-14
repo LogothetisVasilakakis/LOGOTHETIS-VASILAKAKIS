@@ -1,9 +1,9 @@
 # LOGOTHETIS-VASILAKAKIS
 LOGOTHETIS VASILAKAKIS
 
-# Hi there, I'm Logothetis! 👋
+# Hi there, I'm Logothetis!
 
-### 🎓 Computer Science Student @ Athens University of Economics and Business (AUEB)
+### 🎓 Computer Science Student at Athens University of Economics and Business (AUEB)
 
 I am a 6th-semester Computer Science student with a passion for building software solutions and exploring the vast world of technology. I specialize in backend development, automation, and web platforms, always looking for the next challenge.
 
