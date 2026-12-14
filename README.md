@@ -41,9 +41,5 @@ I am actively looking for:
 ## 📫 Connect with me
 
 - 📧 Email: logothetisvasilakakis@gmail.com
-- 💼 LinkedIn: [Το link του προφίλ σου]
+- 💼 LinkedIn: https://www.linkedin.com/in/logothetis-vasilakakis-a266233b1/
 - 📍 Based in: Athens, Greece
-
----
-
-### "Code is the tool, but logic is the craft."
